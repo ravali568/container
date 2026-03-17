@@ -1,0 +1,30 @@
+.container {
+    height: 700px;
+    margin: 80px;
+    padding-left: 50px;
+}
+
+.container-1 {
+    display: inline-block;
+    width: 300px;
+}
+
+.container-2 {
+    display: inline-block;
+    width: 300px;
+    vertical-align: top;
+}
+
+.container-3 {
+    display: inline-block;
+    width: 300px;
+}
+
+.container-4 {
+    display: inline-block;
+    width: 300px;
+}
+
+img {
+    width: 100%;
+}
